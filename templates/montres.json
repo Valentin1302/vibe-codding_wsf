@@ -1,0 +1,14 @@
+{
+  "categorie": "montres",
+  "marques": ["Rolex", "Omega", "Seiko", "Longines", "Tissot"],
+  "champs": {
+    "modele": "text",
+    "annee": "int",
+    "mouvement": ["manuel", "automatique"],
+    "calibre": "text",
+    "diametre_mm": "int",
+    "etancheite": "text"
+  },
+  "sources": ["wikipedia", "wikimedia_commons"],
+  "champs_libres": true
+}

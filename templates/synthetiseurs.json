@@ -1,0 +1,14 @@
+{
+  "categorie": "synthetiseurs",
+  "marques": ["Moog", "Roland", "Yamaha", "Korg", "Sequential"],
+  "champs": {
+    "modele": "text",
+    "annee": "int",
+    "type_synthese": ["analogique", "numérique", "FM", "hybride"],
+    "polyphonie": "int",
+    "clavier": "text",
+    "midi": "bool"
+  },
+  "sources": ["wikipedia", "wikimedia_commons"],
+  "champs_libres": true
+}

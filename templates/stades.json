@@ -1,0 +1,16 @@
+{
+  "categorie": "stades",
+  "marques": ["FC Barcelone", "Real Madrid", "Paris Saint-Germain", "Olympique de Marseille"],
+  "champs": {
+    "nom": "text",
+    "ville": "text",
+    "pays": "text",
+    "capacite": "int",
+    "annee_inauguration": "int",
+    "club_residant": "text",
+    "architecte": "text",
+    "surface": ["naturelle", "hybride", "synthétique"]
+  },
+  "sources": ["wikipedia", "wikimedia_commons"],
+  "champs_libres": true
+}

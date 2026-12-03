@@ -1,0 +1,14 @@
+{
+  "categorie": "appareils_photo",
+  "marques": ["Leica", "Canon", "Nikon", "Pentax", "Olympus"],
+  "champs": {
+    "modele": "text",
+    "annee": "int",
+    "format_film": ["24x36", "moyen format", "instantané"],
+    "type": ["reflex", "télémétrique", "compact"],
+    "monture": "text",
+    "objectif_origine": "text"
+  },
+  "sources": ["wikipedia", "wikimedia_commons"],
+  "champs_libres": true
+}

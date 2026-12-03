@@ -1,0 +1,146 @@
+{
+  "HP": {
+    "articles": [
+      {
+        "titre": "Calculatrices HP",
+        "extrait": "magnétiques. En 1977, HP sort trois calculatrices: HP-92 : calculatrice financière évoluée avec imprimante. HP-97S : calculatrice HP-97 avec un port d'extension",
+        "url": "https://fr.wikipedia.org/wiki/Calculatrices_HP",
+        "source": "wikipedia"
+      },
+      {
+        "titre": "Hewlett-Packard",
+        "extrait": "de calculateur scientifique. Il est suivi par le « HP-2115 » en 1967 et le « HP-2114 » en 1968 ; en 1968, de grosses calculatrices programmables HP-9100",
+        "url": "https://fr.wikipedia.org/wiki/Hewlett-Packard",
+        "source": "wikipedia"
+      },
+      {
+        "titre": "Calculatrice",
+        "extrait": "pour le calcul avant l'arrivée des calculatrices, ni de rappeler que cette arrivée sur le marché a stoppé net la fabrication des calculatrices mécaniques",
+        "url": "https://fr.wikipedia.org/wiki/Calculatrice",
+        "source": "wikipedia"
+      }
+    ],
+    "champs": {
+      "modele": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "annee": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "logique": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "programmable": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "affichage": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "alimentation": {
+        "valeur": null,
+        "source": "a_verifier"
+      }
+    }
+  },
+  "Texas Instruments": {
+    "articles": [
+      {
+        "titre": "Texas Instruments",
+        "extrait": "processeurs, capteurs, connectivité sans fil et calculatrices scientifiques. En avril 2011, Texas Instruments annonce l'acquisition National Semiconductor",
+        "url": "https://fr.wikipedia.org/wiki/Texas_Instruments",
+        "source": "wikipedia"
+      },
+      {
+        "titre": "Calculatrices graphiques Texas Instruments",
+        "extrait": "les articles homonymes, voir Calculatrice (homonymie). La société Texas Instruments diffuse depuis 1990 des calculatrices graphiques, utilisées aussi bien",
+        "url": "https://fr.wikipedia.org/wiki/Calculatrices_graphiques_Texas_Instruments",
+        "source": "wikipedia"
+      },
+      {
+        "titre": "Instrument de calcul",
+        "extrait": "Règle à calcul Calculatrice à crosses : parfois improprement incluse dans la catégorie des calculatrices mécaniques On parle de machine à calculer (terminologie",
+        "url": "https://fr.wikipedia.org/wiki/Instrument_de_calcul",
+        "source": "wikipedia"
+      }
+    ],
+    "champs": {
+      "modele": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "annee": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "logique": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "programmable": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "affichage": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "alimentation": {
+        "valeur": null,
+        "source": "a_verifier"
+      }
+    }
+  },
+  "Casio": {
+    "articles": [
+      {
+        "titre": "Casio",
+        "extrait": "(Radio-pilotees) FELITE Casio Sport EDIFICE Casio Collection Wake Up Timer Instruments de musique Calculatrices grand public Calculatrices scolaires et graphiques",
+        "url": "https://fr.wikipedia.org/wiki/Casio",
+        "source": "wikipedia"
+      },
+      {
+        "titre": "Casio FX 92 Collège",
+        "extrait": "Collège Vue d'une Casio FX 92 Collège La Casio FX-92 Collège constitue une série de calculatrices commercialisées en France par Casio depuis le début des",
+        "url": "https://fr.wikipedia.org/wiki/Casio_FX_92_Collège",
+        "source": "wikipedia"
+      },
+      {
+        "titre": "Casio Graph 65",
+        "extrait": "La Casio Série cfx-9850 ou Casio Graph 65 est une famille de calculatrices graphiques scientifiques à notation infixe introduite en 1996 par Casio Computer",
+        "url": "https://fr.wikipedia.org/wiki/Casio_Graph_65",
+        "source": "wikipedia"
+      }
+    ],
+    "champs": {
+      "modele": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "annee": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "logique": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "programmable": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "affichage": {
+        "valeur": null,
+        "source": "a_verifier"
+      },
+      "alimentation": {
+        "valeur": null,
+        "source": "a_verifier"
+      }
+    }
+  }
+}

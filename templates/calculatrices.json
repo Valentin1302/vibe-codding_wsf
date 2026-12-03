@@ -1,0 +1,14 @@
+{
+  "categorie": "calculatrices",
+  "marques": ["HP", "Texas Instruments", "Casio"],
+  "champs": {
+    "modele": "text",
+    "annee": "int",
+    "logique": ["RPN", "algébrique", "RPN + algébrique"],
+    "programmable": "bool",
+    "affichage": "text",
+    "alimentation": "text"
+  },
+  "sources": ["wikipedia", "wikimedia_commons"],
+  "champs_libres": true
+}
