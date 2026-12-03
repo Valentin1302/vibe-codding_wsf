@@ -58,4 +58,3 @@ relance, question à l'enseignant) et ce qui aurait été évalué.
 - **LM Studio** : confidentialité et coût nuls, adapté à des tâches courtes et bien cadrées, avec relecture mais temps de réponse qui peut durer plusieurs minutes.
 - **Base44** : Prototype rapide et app affiché directement sur la apge.
 - **Maestro** : [à compléter].
-Recommandation : Je priorise BASE44 pour son hergonomie et efficace.

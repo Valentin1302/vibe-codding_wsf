@@ -70,7 +70,7 @@ npx expo start                                # puis "w" (navigateur) ou scan du
 
 ## 3. Maestro
 
-Statut : [à compléter : accès obtenu ou demande d'invitation en attente depuis le JJ/MM].
+Statut : [à compléter]
 
 ## Règles respectées
 
