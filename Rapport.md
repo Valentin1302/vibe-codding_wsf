@@ -14,7 +14,7 @@ captures d'écran, notation sur sept critères.
 ## 2. Parcours B : Base44
 **Résultat** : application web en ligne : https://maroon-track-vintage-vault.base44.app
 **Fonctions** : onboarding, liste, fiche, statut, collecte auto : [oui] ; cote, carte manuelle,
-champs libres, communauté : [à cocher selon l'état réel].
+champs libres.
 **Temps passé** : 1h · **Nombre de prompts** : 5
 
 **Incidents observés**
