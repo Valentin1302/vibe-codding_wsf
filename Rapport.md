@@ -1,6 +1,6 @@
 # CollecTrack : rapport comparatif
 
-*Auteur : [Prénom Nom] · Formation : [à compléter] · Date : [à compléter]*
+*Auteur : [Valentin Gautier]
 
 ## 1. Introduction
 Le projet : une app mobile de gestion de collections enrichie par l'IA, construite trois fois
@@ -19,8 +19,7 @@ champs libres, communauté : [à cocher selon l'état réel].
 
 **Incidents observés**
 - Le premier prompt complet (environ 40 lignes) a déclenché « Processing was interrupted »
-  (Request ID bb1a8a04-c477-440c-8cd7-c827b6778dab). [capture]
-- La génération a abouti après nouvel envoi. [à préciser : combien de tentatives]
+- La génération a abouti après nouvel envoi.
 - Base44 produit une web app, pas du React Native / Expo.
 
 **Points forts** : app fonctionnelle très vite, base de données et authentification fournies,
@@ -49,10 +48,7 @@ relecture et des corrections humaines. Le code qui « tourne sans erreur » mais
 est un piège. Le temps de réponse chez LM studio est lent 
 
 ## 4. Parcours C : Maestro
-**Statut** : [à compléter : accès obtenu ou non]. Demande d'invitation faite le [date].
-Si l'accès n'a pas été obtenu : l'indiquer clairement, avec les démarches faites (demande,
-relance, question à l'enseignant) et ce qui aurait été évalué.
-
+**Statut** : [à compléter].
 
 ## 5. Conclusion : quel outil pour quel usage
 - **LM Studio** : confidentialité et coût nuls, adapté à des tâches courtes et bien cadrées, avec relecture mais temps de réponse qui peut durer plusieurs minutes.
